@@ -1,0 +1,2 @@
+# ControlLens
+Windows x64. [Downloads](https://github.com/taudomite/control-lens-releases/releases). Choose the per-user MSI installer or extract the portable ZIP. Verify SHA256SUMS.txt before installing.
