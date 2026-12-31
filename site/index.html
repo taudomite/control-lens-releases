@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>ControlLens · Windows x64</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header><a class="brand" href="#home"><i></i>ControlLens</a><nav>
+<a href="#rules" data-en="Automation">Kịch bản</a><a href="#guide" data-en="Guides">Hướng dẫn</a>
+<button id="language">English</button><button id="theme" aria-label="Light / dark">◐</button></nav></header>
+<main id="home"><section class="hero">
+<div><small>WINDOWS X64 &nbsp; / &nbsp; 0.2.0</small>
+<h1 data-en="One place for your devices.">Mọi thiết bị, một nơi điều khiển.</h1>
+<p data-en="Adjust the screen, speakers and microphone from a single window. Save your settings and switch profiles when you change tasks.">Chỉnh màn hình, loa và mic từ một cửa sổ. Lưu lại thiết lập để chuyển nhanh giữa lúc làm việc và giải trí.</p>
+<div class="actions"><a class="primary" id="pdf" href="ControlLens-VI.pdf" data-en="Read the guide ↗">Đọc hướng dẫn ↗</a>
+<a href="#install" data-en="How to install">Cách cài đặt</a></div>
+</div>
+<figure><div class="glass"><img id="shot" src="img/about-vi.jpeg" alt="ControlLens" width="1082" height="742"></div>
+<figcaption><button aria-pressed="true" data-shot="about" data-en="About">Giới thiệu</button><button aria-pressed="false" data-shot="rules" data-en="Automation">Kịch bản</button><button aria-pressed="false" data-shot="elements" data-en="UI elements">Thành phần</button></figcaption></figure>
+</section>
+<section class="quick"><div><small data-en="QUICK CONTROLS">ĐIỀU KHIỂN NHANH</small><h2 data-en="Two shortcuts to remember">Hai phím tắt cần nhớ</h2></div>
+<div><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd><p data-en="Open quick controls">Mở bảng nhanh</p></div>
+<div><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd><p data-en="Toggle your default microphone">Bật hoặc tắt mic mặc định</p></div></section>
+<section id="rules" class="split"><div><small data-en="LOCAL AUTOMATION">TỰ ĐỘNG HÓA TRÊN MÁY</small><h2 data-en="Try a rule before using it">Tạo một kịch bản</h2>
+<p data-en="Move the sliders to generate JSON. This preview cannot change your devices. Save the example as rules.json using Edit JSON, then select Load & check in ControlLens. Back up any existing rules first.">Kéo thanh trượt để tạo JSON. Trang này không điều khiển thiết bị thật. Sao lưu kịch bản cũ, chọn Sửa JSON trong app, lưu mẫu vào rules.json rồi chọn Nạp và kiểm tra.</p>
+<p data-en="Each rule targets all compatible screens and the default speaker. A microphone can only be muted.">Kịch bản áp dụng cho mọi màn hình hỗ trợ và loa mặc định. Kịch bản chỉ có thể tắt mic.</p></div>
+<form id="builder"><label><span data-en="Trigger">Điều kiện</span><select id="trigger"><option value="manual" data-en="Manual">Thủ công</option><option value="battery" data-en="Unplugged">Rút sạc</option><option value="ac" data-en="Plugged in">Cắm sạc</option></select></label>
+<label><span data-en="Brightness">Độ sáng</span><input id="light" type="range" min="1" max="100" value="55"><output id="brightness"></output></label>
+<label><span data-en="Volume">Âm lượng</span><input type="range" id="sound" min="0" max="100" value="20"><output id="volume"></output></label>
+<label><span data-en="Mute mic">Tắt mic</span><input type="checkbox" id="mute"></label>
+<pre id="code" aria-live="polite"></pre><a id="download" download="rules.json" class="primary" data-en="Save rules.json ↓">Lưu rules.json ↓</a></form></section>
+<section class="split" id="install"><div><small data-en="INSTALLATION">CÀI ĐẶT</small><h2 data-en="Choose your setup">Chọn cách sử dụng</h2><p data-en="This development build is unsigned. The public repository contains documentation only. If you have a local package, use the instructions here.">Bản thử nghiệm chưa ký Authenticode. Repo công khai hiện cung cấp tài liệu. Nếu đã có bộ cài trên máy, bạn có thể dùng một trong các cách sau.</p></div>
+<div><details open><summary data-en="Offline kit">Bộ cài ngoại tuyến</summary><p data-en="Extract the kit. In PowerShell, open its folder and run the following command to verify and launch the local MSI.">Giải nén bộ cài. Mở PowerShell tại thư mục đó và chạy lệnh sau để kiểm tra rồi mở MSI cục bộ.</p><code>.\Install-ControlLens.ps1</code></details>
+<details><summary>MSI</summary><p data-en="Close ControlLens, then open the MSI. It installs for the current Windows user.">Đóng ControlLens rồi mở MSI để cài cho tài khoản Windows hiện tại.</p></details>
+<details><summary>Portable ZIP</summary><p data-en="Extract all files into one folder and run ControlLens.exe. Keep the PDF guides beside the executable.">Giải nén tất cả vào cùng thư mục rồi chạy ControlLens.exe. Giữ hai PDF cạnh tệp chương trình.</p></details></div></section>
+<section class="quick" id="guide"><h2 data-en="User guides">Hướng dẫn sử dụng</h2><a href="ControlLens-VI.pdf">Tiếng Việt · PDF ↗</a><a href="ControlLens-EN.pdf">English · PDF ↗</a></section></main>
+<footer>ControlLens &nbsp; · &nbsp; v0.2.0 <a href="THIRD-PARTY-NOTICES.txt" data-en="Licenses">Giấy phép</a><a href="https://github.com/taudomite/control-lens-releases">GitHub ↗</a></footer></body></html>
